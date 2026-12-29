@@ -1,0 +1,12 @@
+<resources>
+    <color name="bg_dark">#070C16</color>
+    <color name="surface_glass">#B80B1424</color>
+    <color name="surface_card">#E80D1729</color>
+    <color name="guardian_blue">#00E5FF</color>
+    <color name="guardian_blue_deep">#2979FF</color>
+    <color name="exit_red">#FF2D55</color>
+    <color name="ai_violet">#B388FF</color>
+    <color name="text_primary">#F4F8FF</color>
+    <color name="text_muted">#9CB3CC</color>
+    <color name="stroke_subtle">#4000E5FF</color>
+</resources>

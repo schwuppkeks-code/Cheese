@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">RoomTrace</string>
+    <string name="start_scan">START VIDEO SCAN</string>
+    <string name="finish_now">FINISH SCAN</string>
+    <string name="mark_exits_hint">Drag red lines across room exits / doorways</string>
+    <string name="tap_room_hint">Tap the room so AI guesses its name</string>
+    <string name="demo_room">Demo</string>
+    <string name="undo_exit">Undo</string>
+    <string name="cancel">Cancel</string>
+    <string name="enter_walk">WALK INSIDE</string>
+    <string name="dollhouse">Dollhouse</string>
+    <string name="first_person">1st Person</string>
+    <string name="ai_predict_on">AI Predict ON</string>
+    <string name="ai_predict_off">AI Predict OFF</string>
+    <string name="rescan">Rescan</string>
+    <string name="jump">JUMP</string>
+    <string name="settings_title">AI &amp; Scan Settings</string>
+</resources>
