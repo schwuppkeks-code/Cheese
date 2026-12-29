@@ -16,5 +16,5 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "RoomTrace"
+rootProject.name = "CheeseVR"
 include(":app")

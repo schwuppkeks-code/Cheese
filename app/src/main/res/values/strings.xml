@@ -1,5 +1,5 @@
 <resources>
-    <string name="app_name">RoomTrace</string>
+    <string name="app_name">CheeseVR</string>
     <string name="start_scan">START VIDEO SCAN</string>
     <string name="finish_now">FINISH SCAN</string>
     <string name="mark_exits_hint">Drag red lines across room exits / doorways</string>

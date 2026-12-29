@@ -97,7 +97,7 @@ class MainActivity : AppCompatActivity() {
     )
     private var scaleIndex = 2 // Default Toy 0.25x so shrinking feels dramatic right away!
 
-    private val prefs by lazy { getSharedPreferences("roomtrace_prefs", Context.MODE_PRIVATE) }
+    private val prefs by lazy { getSharedPreferences("cheesevr_prefs", Context.MODE_PRIVATE) }
 
     private val permissionLauncher = registerForActivityResult(
         ActivityResultContracts.RequestPermission()
@@ -622,12 +622,12 @@ class MainActivity : AppCompatActivity() {
     private fun startVideoRecordingIfAvailable() {
         val vc = videoCapture ?: return
         runCatching {
-            val name = "RoomTrace_${SimpleDateFormat("yyyyMMdd_HHmmss", Locale.US).format(Date())}.mp4"
+            val name = "CheeseVR_${SimpleDateFormat("yyyyMMdd_HHmmss", Locale.US).format(Date())}.mp4"
             val cv = ContentValues().apply {
                 put(MediaStore.MediaColumns.DISPLAY_NAME, name)
                 put(MediaStore.MediaColumns.MIME_TYPE, "video/mp4")
                 if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.Q) {
-                    put(MediaStore.Video.Media.RELATIVE_PATH, "Movies/RoomTrace")
+                    put(MediaStore.Video.Media.RELATIVE_PATH, "Movies/CheeseVR")
                 }
             }
             val outputOpts = MediaStoreOutputOptions.Builder(
@@ -660,7 +660,7 @@ class MainActivity : AppCompatActivity() {
         }
         AlertDialog.Builder(this)
             .setTitle(R.string.settings_title)
-            .setMessage("By default RoomTrace uses 100% offline on-device AI to name your room and predict hidden Minecraft-style voxels.\n\nOptionally add a Gemini API key to upgrade room naming to Gemini 2.5 Flash Vision.")
+            .setMessage("By default CheeseVR uses 100% offline on-device AI to name your room and predict hidden Minecraft-style voxels.\n\nOptionally add a Gemini API key to upgrade room naming to Gemini 2.5 Flash Vision.")
             .setView(input)
             .setPositiveButton("Save") { _, _ ->
                 val v = input.text.toString().trim()

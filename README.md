@@ -1,4 +1,4 @@
-# RoomTrace (Cheese) — Dummy Test Android APK
+# CheeseVR — Android Room Scanner & Miniature 3D Explorer
 
 A lightweight, self-contained Android room-scanning and miniature 3D exploration prototype designed to run smoothly on **Samsung Galaxy A17 (4G & 5G)** as well as modern **Android 15–17** devices — **no ARCore certification required** and **no paid API keys required**.
 
@@ -9,7 +9,7 @@ A lightweight, self-contained Android room-scanning and miniature 3D exploration
    - Anchored using live fused orientation (`ROTATION_VECTOR` → `GAME_ROTATION_VECTOR` → `ACCELEROMETER + MAGNETIC_FIELD` fallback for phones without a gyroscope).
 
 2. **Start Video Scan + Live Blue VR Guardian Lines + 100% Load Bar**
-   - Tap **`START VIDEO SCAN`** to begin recording video (via CameraX `VideoCapture` saved to `Movies/RoomTrace`, with graceful automatic fallback to live-analysis mode on devices with strict Camera2 surface limits).
+   - Tap **`START VIDEO SCAN`** to begin recording video (via CameraX `VideoCapture` saved to `Movies/CheeseVR`, with graceful automatic fallback to live-analysis mode on devices with strict Camera2 surface limits).
    - Pure-Kotlin real-time Sobel edge & floor-seam analyzer draws electric **BLUE wireframe lines** tracing wall corners, floor baseboards, ceiling seams, and furniture contours, alongside a perspective-projected **VR Guardian safety floor grid**.
    - Top **load bar (`0% -> 100%`)** fills as 36 azimuth sectors × 3 vertical bands (walls, floor, ceiling) are scanned. A translucent corner **2D radar floorplan** shows live predicted shape, red exits, and player cone.
 
